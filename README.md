@@ -2,11 +2,6 @@
 
 # Seungwoo Son
 
-### Geospatial Data Developer
-
-
-공간정보 데이터를 가공하고 처리해
-효율적으로 유용한 시스템을 만드는 개발자입니다
 
 <br/>
 
